@@ -15,13 +15,13 @@ subprocess and exchanges newline-delimited JSON messages:
 ```text
 AI client                       iottack mcp server
     |                                  |
-    |-- initialize ------------------>|
+    |-- initialize ------------------->|
     |<- {protocolVersion, serverInfo} -|
     |                                  |
-    |-- tools/list ------------------>|
+    |-- tools/list ------------------->|
     |<- [{name, description, schema}] -|
     |                                  |
-    |-- tools/call noise-handshake -->|
+    |-- tools/call noise-handshake --->|
     |   {host: "192.168.1.50"}         |
     |<- {content: [{type:"text", ...}]}|
     |                                  |
